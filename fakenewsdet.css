@@ -1,0 +1,199 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background: #eaf6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Container with gradient, rounded corners, shadow */
+.container {
+  background: linear-gradient(135deg, #ffffff, #f0f4f8);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.1);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Heading with icon */
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Input area with typing placeholder */
+textarea {
+  width: 90%;
+  height: 160px;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1.5px solid #ccc;
+  outline: none;
+  resize: none;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  font-family: "Roboto", sans-serif;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+textarea:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+textarea::placeholder {
+  color: #999;
+  opacity: 1;
+  animation: typing 3s infinite alternate;
+}
+
+@keyframes typing {
+  0% { opacity: 0; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+/* Button group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* Detect button with deep blue */
+button.detect-btn {
+  background: #1E88E5;
+}
+
+button.detect-btn:hover {
+  background: #1565C0;
+}
+
+/* Clear button with light grey */
+button.clear-btn {
+  background: #BDBDBD;
+  color: #333;
+}
+
+button.clear-btn:hover {
+  background: #9E9E9E;
+}
+
+/* Loading spinner */
+.spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #1E88E5;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin: 15px auto;
+  display: none;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Result box with fade-in + slide-up animation */
+#resultBox {
+  margin-top: 15px;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#resultBox.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Real news style with tick */
+.real::before {
+  content: "✔";
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.real {
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #2e7d32;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Fake news style with cross */
+.fake::before {
+  content: "✖";
+  color: #c62828;
+  font-weight: bold;
+}
+
+.fake {
+  color: #c62828;
+  background: #ffebee;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #c62828;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

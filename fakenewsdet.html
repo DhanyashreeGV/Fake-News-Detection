@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Detector</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="fakenewsdet.css">
+</head>
+<body>
+  <div class="container">
+    <h1>
+      📰 News Detector
+    </h1>
+    <p>Insert news below and check if it's real or fake</p>
+    
+    <textarea id="newsInput" placeholder="Type or paste news here..."></textarea>
+
+    <div class="button-group">
+      <button id="detectBtn" class="detect-btn">🔍 Detect</button>
+      <button id="clearBtn" class="clear-btn">🗑 Clear</button> <!--changed-->
+    </div>
+
+    <!-- Loading spinner -->
+    <div id="spinner" class="spinner"></div>
+
+    <!-- Result box -->
+    <div id="resultBox"></div>
+  </div>
+
+  <!-- Link JS -->
+  <script src="fakenewsdet.js"></script>
+</body>
+</html>
